@@ -494,8 +494,8 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 645	Thymus praecox	8	6	5	3	8	1	0		
 646	Clinopodium acinos	9	6	3	2	5	1	0		
 647	Alyssum montanum	9	6	4	2	7	1	0		
-648	Asperula cynanchica cynanchica	7	-1	5	3	8	3	0		
 648	Asperula cynanchica	7	-1	5	3	8	3	0		
+648	Asperula cynanchica cynanchica	7	-1	5	3	8	3	0		
 649	Festuca cinerea	9	8	4	2	6	1	0		
 650	Teucrium montanum	8	7	4	1	9	1	0		
 651	Festuca valesiaca	8	7	7	2	7	2	0		
@@ -2083,7 +2083,6 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 3359	Chara vulgaris									
 3360	Cymbella microcephala									
 3361	Tolypella glomerata									
-3362	Chara contraria									
 3363	Chara aculeolata									
 3364	Cocconeis placentula									
 3365	Cymbella silesiaca									
@@ -2127,7 +2126,7 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 3407	Trifolium medium	7	6	4	4	6	3	0		
 3408	Artemisia armeniaca	8	5		4.3			0		
 3409	Lilium croceum	7	-1	4	5	8	3	0		
-3411	Helleborus bocconei		4.4		49	7.9	5.4	0		
+3411	Helleborus bocconei		4.4		4.9	7.9	5.4	0		
 3412	Viola alba dehnhardtii	5	7	4	5	7	6	0		
 3413	Lonicera etrusca	7	8.7		3.2	6.8	4	0		
 3414	Erica scoparia	7	7.3		3.7	3	2.5	0		
@@ -2529,7 +2528,6 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 3838	Jasione laevis	9		2	4.6	2.5	1.5	0		
 3839	Campanula herminii	9	3		6	2	1	0		
 3840	Narcissus bulbocodium	8	6		4.5	3	3	0		
-3841	Cytisus balansae europaeus	8.5	3.5		3.5	3	1.5	0		
 3842	Orobanche rapum-genistae	7.5	6.5		4.5	2.8	2	0		
 3843	Senecio pyrenaicus	8.5	2.5		3.5	3	1.5	0		
 3844	Euphorbia hyberna					5.4	4.3	0		
@@ -2658,7 +2656,7 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 3967	Callitriche brutia	8.3	6.8	2	10.3	5	4.5	0.5		
 3968	Montia fontana amporitana	8			8.6	4	3.3	0		
 3969	Ranunculus longipes	8	5		12	3	2			
-3970	Neoschischkinia pourrettii	8	8		4	7	3	0		
+3970	Agrostis pourretii	8	8		4	7	3	0		
 3971	Pulicaria arabica hispanica	8	11		4	8		1		
 3972	Lythrum borysthenicum	8	8.5		7.3	4.7		0		
 3973	Tolpis umbellata	9	9		2	2	1	0		
@@ -2704,7 +2702,7 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 4014	Linaria triornithophora	9	7		4	2	1			
 4015	Adenocarpus complicatus	8.3	7.6		3.4	2.6	2.6	0		
 4016	Genista obtusiramea	9	6		4	2	1			
-4017	Cytisus oromediterraneus									
+4017	Cytisus oromediterraneus	8.5	3.5		3.5	3	1.5	0		
 4018	Festuca elegans	9	8		2	4	1	0		
 4019	Genista hystrix legionensis	9	6		2	7	1			
 4020	Helianthemum apenninum urrielense	8	7	2	2	8	1	0		
@@ -2994,7 +2992,7 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 4307	Festuca beckeri	8	4.5		4.8					
 4308	Sabulina viscosa									
 4309	Viola kitaibeliana	8.5	7.3	6	2.8	6.4	2.4	0.3		
-4310	Nymphaea lotus									
+4310	Nymphaea lotus therminalis									
 4311	Silene nivalis									
 4312	Festuca ovina supina	7	-1	3	-1	3	1	0		1
 4313	Potentilla aurea chrysocraspeda	8	3	4	4	3	2	0		
@@ -3116,7 +3114,7 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 4429	Campanula alpina	7.5	2.7	5	5.4	4	2	0		
 4430	Luzula spicata	7.9	2.2	6	4.7		1.9	0		
 4431	Cerastium transsilvanicum									
-4432	Bupleurum falcatum	6	6	6	3	9	3	0		
+4432	Bupleurum falcatum cernuum	6	6	6	3	9	3	0		
 4433	Carduus kerneri	8	3.3		6.5					
 4434	Androsace lactea	8	3	4	3.3	7.7	2	0		
 4435	Sesleria coerulans	8	3		6.3					
@@ -3291,7 +3289,7 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 4612	Isoetes durieui 	7.5	9.5		9.5		2.5	0		
 4613	Lotus angustissimus 	8.2	8				2.8	2.3		
 4614	Lythrum hyssopifolia	7.9		8	7			1.1		
-4615	Heliotropium supinum	8.8	9.8		7.3	6.8	0.5			
+4615	Heliotropium supinum	8.8	9.8		7.3	6.8		0.5		
 4616	Crypsis schoenoides	8.3			6.9	7.4	5.5			
 4617	Euphorbia chamaesyce	7.9	8.7	8	2.8	7.2	0.2			
 4618	Paspalum distichum	7	8.5		8.7	6.7	6	0		
@@ -3426,7 +3424,7 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 4749	Capparis sicula	8.5	9.3		2.3	7	4.5	1.5		
 4750	Lygeum spartum	8.5	11.5		2.5	8	5.5	1		
 4751	Pallenis spinosa	8.5	8.8		2.8	7.7		0.3		
-4752	Carlina hispanica Lam.									
+4752	Carlina hispanica									
 4753	Squilla pancration	9	10		1	4	2			
 4754	Asphodelus ramosus ramosus	8	8.5		3.3	7.3	5.3	0.3		
 4755	Carlina lanata	7.5	8.7		2.5	7	5.5	1		
@@ -3551,8 +3549,6 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 4875	Lamium album	6.6	5.6		5	5.8	8.3	0		
 4876	Sempervivum arachnoideum	9	3.1	4	2.3	2.7	1	0		
 4877	Sempervivum arachnoideum tomentosum	9	3.1	4	2.3	2.7	1	0		
-4878	Sedum annuum	8.9	3	5	3.5	4	1.3	0		
-4879	Carex bohemica	7.9		6	8.1	6.4	4.6	0.2		
 4880	Radiola linoides	8		4		3.8	2	0.3		
 4881	Veronica scutellata	8.2	4.8	7	9.1	3.9	2.9	0.2		
 4882	Elatine hexandra	7.6	6	3	9	4.2	3.8	0		
@@ -3654,6 +3650,21 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 4980	Ononis natrix natrix	8.3	8.8		3.4	7.9		0.8		
 4981	Santolina benthamiana									
 4982	Satureja montana montana	8	6.8		3.5	7	2.5	0		
+4983	Encalypta streptocarpa	5	-1	5	5	8				
+4984	Lycopodiella inundata	8.2	4.5	4	9	2.3	1.2	0		
+4985	Santolina chamaecyparissus aggr.	8.8	8.5		2.3		4.5	0		
+4987	Silene legionensis	9	5		1	7	1			
+4988	Inula montana	8.3	7		2.3	7.7	1.3	0		
+4989	Knautia arvensis collina	7	6	3	4	-1	4	0		
+4990	Chara spinosa-vaillantii									
+4991	Chara contraria 									
+4992	Potamogeton compressus	5.8	5.1	6	11.9	7.2	4.3	0.2		
+4994	Anagallis minima	7.8		4	6.9	4.2	2.8	0		
+4995	Hypericum humifusum	7.1	5.6	3	6.7		2.9	0		
+4996	Chamaemelum nobile	8.3				4	3.7	0		
+4997	Conopodium majus	7.2	5.2	2	4.7	4.2	3.8	0		
+4998	Bassia hirsuta	8.9	6.1	8	6.9	7.5	7	7		
+4999	Limonium bellidifolium		8.9			8	4.3	6		
 5001	Angelica palustris	7	6	6	8	-1	-1	0		
 5002	Helosciadium repens	9	6	3	7	7	7	1		
 5003	Botrychium simplex	6	4	4	5	1	2	0		
@@ -3708,3 +3719,343 @@ Plant_BERN5_ID	Plant_Name	Light	Temperature	Continentality	Moisture	Reaktion	Nit
 5067	Bromus grossus	6	7	4	5	7		0		
 5068	Gladiolus palustris	8	6	4	6	8	2	0		
 5069	Artemisia laciniata			8				7		
+5100	Artemisia caerulescens gallica	8.5	8		6.5	8.5	6.5	5.5		
+5101	Puccinellia tenuifolia	8	9		8	7	8			
+5102	Hornungia procumbens	8.1		8	8	7	4			
+5103	Carex divisa	8	7.2		7.3	6.8	4.5	2		
+5104	Lotus palustris	7	11		8	7	6	1		
+5105	Alopecurus bulbosus	8	6.8	3	7.5	7	5.8	2.5		
+5106	Sonchus maritimus	8.8	7.8		5.5	8.5	6	6		
+5107	Aeluropus littoralis	8.6			6.1	8	6	7.3		
+5108	Phragmites australis chrysanthus	7	5	-1	10	7	-1	0		
+5109	Linum maritimum	8.5	8.3		7.3	7	4.5	5.7		
+5110	Trifolium squamosum	8.6				6.2		1.6		
+5111	Hordeum secalinum	8.2	6.8	4		5.8	5.2	1.6		
+5112	Melilotus indicus	8.3		6	4.2	6.5	5.8	1		
+5113	Scorzonera laciniata	7.8			3.7	8		1.2		
+5114	Thinopyrum acutum									
+5115	Crepis vesicaria taraxacifolia	8.1			4.4	6.9	5.3	0		
+5117	Galium album album	7	-1	3	5	7	5	0		
+5118	Achillea ageratum	8	8.3		6.5	6	5	0		
+5119	Trifolium lappaceum	7.7	9.3				3.5	0.3		
+5120	Prunella hyssopifolia	8.7	6.8			5.7	3.3	0		
+5121	Epipactis helleborine helleborine	3	5	3	5	7	5	0		
+5122	Prunella grandiflora pyrenaica 	7	-1	5	3	8	3	0		
+5123	Teucrium chamaedrys pinnatifidum	7	6	4	3	8	1	0		
+5124	Cephalaria leucantha	7	7		3	7	2	0		
+5125	Iris lutescens lutescens	8	8.3		3	8	2.5	0		
+5126	Trigonella gladiata	8.4			3	8.3	1.5	0		
+5127	Ruta angustifolia	7.5	8		2.5	7.5	3.5	0		
+5128	Althaea hirsuta	7.9			3.8	7.3		0.2		
+5129	Vicia sativa amphicarpa					6.6		0		
+5130	Valantia muralis	8	8.7		3.3	7	4.5	0.5		
+5131	Bupleurum baldense opacum	9	7.7		2.3	7.3	2	0		
+5132	Carlina corymbosa	7	8		2.6	8	4.5	0.5		
+5133	Filago germanica	8.1		4	3.3	4.8	2.3	0		
+5134	Crepis sancta	8			4.6	8	5.5	0.5		
+5135	Sanguisorba verrucosa	7.7	8		3		2.7	0.5		
+5136	Carex liparocarpos liparocarpos	8.6	6.9		2.6	7.3	1.7	0		
+5137	Crepis suffreniana	7	9		3	6	2	0		
+5138	Achillea tomentosa	9	6		4	3	2	0		
+5139	Centaurea paniculata	8	7.6		2.9		2.8	0		
+5140	Sedum ochroleucum	9	7.5		2	6	1	0		
+5141	Galium corrudifolium	9		8.3	3	7	2.5	0		
+5142	Sabulina tenuifolia									
+5143	Centranthus calcitrapae	7.1	7.9		2.9	6.8	3.5	0		
+5144	Arabis verna	6.6	7.6		3.8	6.5	5.3	0		
+5145	Genista lobelii	7	4		2	4	4	0		
+5146	Iberis saxatilis	8	6.3		3.1	7	2	0		
+5148	Klasea nudicaulis	9	4.5		2.7	7.3	1.7	0		
+5149	Valeriana tuberosa	8.7			4	6.5	2	0		
+5150	Lavandula angustifolia angustifolia	8.5	6		3.5	5.5	3.5	0		
+5151	Stipa iberica	9	7.5		2	8.5	1.5	0		
+5152	Cerastium arvense suffruticosum	8	-1	5	4	6	4	0		
+5153	Santolina decumbens decumbens	8	8		2	8	5	0		
+5154	Potentilla hirta									
+5155	Linum campanulatum	9	6.3		5	7.5	2	0		
+5156	Juniperus oxycedrus oxycedrus	8.3			3.1	6.9	2.6	0.5		
+5157	Coronilla minima lotoides	8.7	6.8		2.3	7.7	1.7	0		
+5158	Fumana ericifolia	8.8	7.7		2.3	8	1.7	0		
+5159	Koeleria vallesiana vallesiana	9	8	5	1	9	1	0		
+5160	Helianthemum syriacum	8.7	9.3		2	7.7	2	0		
+5161	Coronilla juncea	8.5	9		3	7	3.5	0		
+5162	Teucrium aureum									
+5163	Seseli montanum	8.3		4	3.1	7.2	1.9	0		
+5164	Helianthemum nummularium obscurum	7	6	4	3	7	1	0		
+5165	Carex oedipostyla	6	8		3.5	4	3.5	0		
+5166	Anacamptis morio picta	7	5	3	4	7	3	0		
+5167	Cladonia verticillata									
+5169	Cladonia endiviaefolia									
+5170	Galium divaricatum	8.3	8.8			4.3	3	0		
+5171	Silene gallica quinquevulnera	7.8		4	3.7			0		
+5172	Crassula tillaea	8.2				5	2.5	0		
+5173	Linaria arvensis	7	7.4	2	4.3	6	4	0		
+5174	Diploschistes scruposus									
+5175	Toninia aromatica									
+5176	Squamarina cartilaginea									
+5177	Gyalolechia fulgens									
+5178	Acarospora schleicheri									
+5179	Trifolium suffocatum	8	8.7		4.3	5		0		
+5180	Riccia nigrella									
+5181	Didymodon acutus									
+5182	Centaurea jacea timbalii 	7	-1	5	-1	-1	-1	0		
+5183	Seseli kochii 	7	7		3	7	2	0		
+5184	Jasonia tuberosa	8.5	7			6.5	3	0		
+5185	Plantago maritima serpentina			6						
+5186	Leontodon hirtus	8.5	7.3		5	8	2	0		
+5187	Carex flacca flacca	7	-1	3	6	8	-1	1		
+5188	Agrostis stolonifera maritima	8	-1	5	7	-1	5	0		
+5189	Althenia filiformis	8	8.5		12	7.5	6.5	5.5		
+5190	Lamprothamnium papulosum									
+5191	Chara canescens									
+5192	Tolypella salina									
+5193	Riella helicophylla									
+5194	Senecio leucanthemifolius	7.9			3.6			1		
+5195	Limonium pseudominutum	8	9		5	5	5	6		
+5196	Pallenis maritima	8.5	9		4	5.5	4.5	5		
+5197	Catapodium marinum	8.5	11		4	7.5	3	3		
+5198	Limbarda crithmoides longifolia 	8.9				8.3	6.2	6		
+5199	Puccinellia convoluta									
+5200	Cutandia maritima	9	10		2.3	7	4.3	4		
+5201	Anthemis maritima	9	9		4	7	4.5	2.5		
+5202	Euphorbia paralias	9	8.7		4	7.3	5.3	3.8		
+5203	Teucrium dunense dunense	9	9		5	7	5	4		
+5204	Malcolmia littorea	9	9.5		4.5	6.5	4.5	3.5		
+5205	Vulpia fasciculata	8.5	9.3		2.8	7		2.3		
+5206	Astragalus tragacantha	8	9		5	6	5	6		
+5207	Thymelaea tartonraira	8.4	9.7				2.9	1.3		
+5208	Damasonium polyspermum	8	7		9	5.5	4	0		
+5209	Lythrum tribracteatum	8	7.6		7.5		3.8	0.6		
+5210	Riella battandieri									
+5211	Elatine macropoda	7.5	6.5		8.5	4.5	4	0		
+5212	Pulicaria vulgaris	8.4			7.8	6.3	6.9	0.7		
+5213	Porella platyphylloidea									
+5214	Scorpiurium circinatum									
+5215	Asplenium petrarchae	7	9.5		1	7	1	0		
+5216	Phagnalon sordidum	7	9		2	6	1	0		
+5217	Melica amethystina	8	8.5		2	5	2	0		
+5218	Limonium echioides	8.5	10		3	8	6.5	4.5		
+5219	Myosotis pusilla	9	8		2	2	1	0		
+5220	Trifolium tomentosum	8	9		4.5	7.5	5	0		
+5221	Dorycnium pentaphyllum gracile	7.6				8.2	2.8	0		
+5222	Xanthium strumarium	8			5.6	7.2	6.5	1		
+5223	Centaurea jacea gaudinii 	7	-1	5	-1	-1	-1	0		
+5224	Lotus maritimus	8.1	6.3	5		8.1	2.3	1.7		
+5225	Ballota nigra nigra	8	6	5	5	-1	8	0		
+5226	Erucastrum nasturtiifolium	8.3	6.6	4	4.3	7.8		0		
+5227	Picris hieracioides umbellata 	8	-1	5	4	8	4	0		
+5228	Sixalix atropurpurea maritima	7.5	8.6		3.5	7	5	0.3		
+5229	Senecio gallicus 	8.5	7.7		2	5	3.5	0		
+5230	Galium tricornutum	7.4			3.4	7.4		0		
+5231	Valerianella echinata	7.7	9		4	6.3	5.7	0		
+5232	Bunium pachypodum	7	8		4	8	6	0		
+5233	Neslia paniculata thracica 	6	6	5	4	8	4	0		
+5234	Centaurea benedicta	8	8.7	8	4	6.8	5.8	0		
+5235	Asperula arvensis 	7.3			3.9	8.4	4.3	0		
+5236	Anchusa azurea	8.7			3.5	7.2	5.2	0		
+5237	Scandix pecten-veneris									
+5238	Gladiolus italicus	7.6			4.1			0		
+5239	Iberis pinnata	7.7	6.9		3.7	7.5	6	0		
+5240	Bunium bulbocastanum	7.2	7	2	4.2	8.8	4.4	0		
+5241	Legousia hybrida	7.3		3	4.2	7.4	4.4	0		
+5242	Agrostemma githago	7.3	5.9		3.9	6.3	5	0		
+5243	Euphorbia falcata 	7.9		6	4.3	7.8		0.2		
+5244	Polycnemum arvense	8.4	6.8	6	3.3	6.4	3.4	0		
+5245	Galium parisiense anglicum	8.5	7.5		2.3		1.7	0		
+5246	Ajuga chamaepitys	7.5		7	3.6	8.5		0		
+5247	Filago pyramidata	8.6	8.8					0		
+5248	Euphorbia segetalis 	7.4			33	6.3	5.9	0		
+5249	Verbena officinalis	8.5				7.1	6.4	0.3		
+5250	Diplotaxis erucoides	8	8.3		3.5	7.5	6	0		
+5251	Amaranthus graecizans silvestris	8.5			4.1	7.8	7.9	0.1		
+5252	Calendula arvensis	7.5	8.3		3.3	7.5	6	0		
+5253	Sisymbrium irio	8		4	3.8	7	6	0		
+5254	Atriplex tatarica	8.9	7.1	8	3.7	7.3	6.2	1.3		
+5255	Malva arborea	8	9		4.8	7.3	8	3		
+5256	Malva cretica	7.3	8.7		4	6.7	7	0		
+5257	Malva trimestris	7.6			4.6	7.3	6.5	0		
+5258	Dysphania multifida									
+5259	Malva pusilla	8		7	4.3	5.7	6.2	0.8		
+5260	Lepidium draba	8.1		8	3.5	7.5	5	0.3		
+5261	Geranium rotundifolium	7.3	6.9		3.7	6.8	5.4	0		
+5262	Centaurea aspera	8.8	8.4		2.3	7	5.2	0		
+5263	Phleum nodosum	7.7	5.4		3.6	6.6	4.4	0		
+5264	Vicia hybrida	7	9.7		3.5	5.5	5.5	0		
+5265	Phlomis herba-venti	8.3	7.4		3.5	7.5	5	0		
+5266	Cynoglossum cheirifolium	8.5	8.7		3.5	7.5	7.5	0		
+5267	Tyrimnus leucographus	7.7	9.7		3.3	6.3	7	0		
+5268	Mantisalca salmantica	8.7	8		2.7	6.7	2.7	0		
+5269	Salvia verbenata									
+5270	Lepidium graminifolium									
+5271	Bromus madritensis									
+5272	Andryala ragusina	8.5	7.5		3	4.5	2.5	0		
+5273	Bromus rubens									
+5275	Triticum aestivum	8.2	7		4.7	6.7	6.2	0		
+5276	Roemeria hybrida	8			2.9	7.3	5.3	0.3		
+5277	Biscutella auriculata	9	7		1	7	5	0		
+5278	Hypecoum imberbe	8.5	8		1.5	5.5		0		
+5279	Hypecoum pendulum	9	8		3	8	6	0		
+5280	Vicia peregrina	8			3.3	7	5.3	0.5		
+5281	Gypsophila vaccaria									
+5282	Peganum harmala	8.8				7	7	6		
+5283	Sclerochloa dura	8.6		7	3.4	7.2	6	0.6		
+5284	Lepidium coronopus	7.9			4.6	6.3	6.8	0.9		
+5285	Typha domingensis	8.3			10.3	6.7	6	1.5		
+5286	Hydrogalium elongatum			4						
+5287	Limonium ovalifolium	8	6		7	7	5	7		
+5288	Limonium costae									
+5289	Aizoanthemopsis hispanica	9	11.5		1	7.5	5.5	2		
+5290	Sonchus crassifolius									
+5291	Aster squamatus									
+5292	Valerianella multidentata									
+5293	Rochelia disperma									
+5294	Crucianella patula									
+5295	Malva aegyptia 	8	12		2	8	7			
+5296	Plantago albicans	8.3	10.3		2	7.7	3.7	0.7		
+5297	Bupleurum semicompositum	8.5	11		4.5	9	3	6		
+5298	Chaenorhinum rupestre									
+5299	Wangenheimia lima	8.5	9.7		2.5	7.2	3.8	0.7		
+5300	Euphorbia sulcata	8	8		4	7	2	0		
+5301	Centaurea melitensis	8.7			1.3	6.5	6	0.5		
+5302	Buglossoides tenuiflora	7.3	7.1		4.3	5	2	0		
+5303	Festuca maritima	8.7	8.3		2		1.7	0		
+5304	Gypsophila struthium hispanica	8.5	9.3		2.4	7.9	3.5	0.5		
+5305	Fumana viridis									
+5306	Thymelaea tinctoria	8	8		2	7	4	0		
+5307	Atractylis humilis	8	8		3	8	3	0		
+5308	Sideritis fruticulosa									
+5309	Cistus libanotis	8.6	8.3		2.3	5.9	2.8	0		
+5310	Cistus clusii	9	9		2	5	2	0		
+5311	Cytisus fontanesii	8.2	8.4		2.2	7.2	2.6	0		
+5312	Helianthemum squamatum	8.6	9.5		2.1	8	3.8	0.5		
+5313	Herniaria fruticosa	8.6	9.5		2.1	8	3.8	0.5		
+5314	Helianthemum violaceum violaceum	9	8		3	7	2	0		
+5315	Ononis tridentata	8.5	9		2.2	8	3.3	0.3		
+5316	Matthiola fruticulosa	9			1.8	7	1.3	0		
+5317	Lepidium subulatum									
+5318	Diplotaxis virgata	8.1	8.3		3	6.7	5.1	0.1		
+5319	Astragalus incanus	8.5	7.7		2.5	7.5	2.5	0		
+5320	Tripidium ravennae	8.3	9.3			8	6.7	2		
+5321	Imperata cylindrica	8.7	10		6.7	7.3	4.7	1		
+5322	Arundo plinii	8.5	9.2			7	6.8	0		
+5323	Salicornia ramosissima									
+5325	Microcnemum coralloides									
+5326	Sphenopus divaricatus	9	9		4	7.5	6	6.5		
+5327	Cressa cretica 	8.31		7.3	8.7	5.7	7.3			
+5328	Lythrum flexuosum									
+5330	Teucrium scordium scordioides	7.4			7.9	7.1		0.9		
+5331	Limonium dichotomum									
+5332	Bolboschoenus maritimus maritimus	8	6	-1	10	8	7	2		
+5333	Bupleurum tenuissimum	8.9	6.8	6	6.2	7.7	3.7	4.3		
+5334	Puccinellia fasciculata	8	6		7	7.3	7	6.7		
+5335	Jacobaea auricula	8.5	9.5		3.2	6.7	3.5	2.1		
+5336	Lepidium cardamine									
+5337	Polypogon maritimus	8.3			6	7	5.8	4.5		
+5338	Rhinanthus mediterraneus	8	5.3		3	6.5	1.5	0		
+5339	Cymbalaria aequitriloba	6			6.5	7	3.5	0		
+5340	Cymbalaria aequitriloba aequitriloba	6			6.5	7	3.5	0		
+5341	Arenaria balearica	3.5	6.5		6.5		3.5	0		
+5342	Rosulabryum elegans									
+5343	Reboulia hemisphaerica									
+5344	Brachythecium rutabulum rutabulum	5	-1	5	4	-1				
+5345	Sedum dasyphyllum	7.6	6	5	2.4	6.3	2.3	0		
+5346	Sedum dasyphyllum dasyphyllum	7.6	6	5	2.4	6.3	2.3	0		
+5347	Sedum andegavense	8	8		2	2	1	0		
+5348	Hypnum cupressiforme cupressiforme	5	-1	5	4	4				
+5349	Phaeoceros laevis									
+5350	Roccella fuciformis									
+5351	Centaurea cineraria	8.5	9		3	7	6	0		
+5352	Campanula fragilis									
+5353	Brassica incana	8			2.9	7	1	0		
+5354	Dianthus sylvestris longicaulis	7			3.9		2.9	0		
+5355	Coronilla valentina	8.3			2.7	7.7	3	0		
+5356	Molineriella laevis	9	7		1	3	2	0		
+5357	Festuca delicatula									
+5358	Cladanthus mixtus	8.5	8.7		1.5	3	1.5	0		
+5359	Aegilops geniculata	8.7	9.3		3.7	7	3.7	0		
+5360	Festuca ampla	8	5		1	4	1	0		
+5361	Serapias lingua	8.3			3.8	403	2.5	0.3		
+5362	Ranunculus bulbosus aleae	8	6	3	3	7	3	0		
+5363	Celtica gigantea									
+5364	Arrhenatherum elatius elatius	8	5	3	5	7	7	0		
+5365	Juncus acutiflorus rugosus	9	6	2	8	5	3	0		
+5366	Limonium opulentum									
+5367	Suaeda kocheri	9	11		8	9	7	8		
+5368	Reaumuria vermiculata	9	12		1	7	2	6		
+5369	Soda oppositifolia	9	11		8	9	7	6		
+5370	Herniaria fontanesii	9	12		1	2	1	0		
+5371	Holcus annuus	7	6		4	4	3	0		
+5372	Anthoxanthum aristatum	7.4	7		2.7	2.8	3	0		
+5373	Flueggea tinctoria									
+5374	Cytisus striatus	8.5	7.5		4	3	2.5	0		
+5375	Cistus psilosepalus	9	7		2	2	1	0		
+5376	Aremonia agrimonoides agrimonoides	4	7	4	5	8	6	0		
+5377	Dianthus polymorphus	8	5.5		4.8					
+5378	Anchusa gmelinii 	8	5		4.8					
+5379	Centaurea pseudomaculosa									
+5380	Achillea micrantha	8	5.8		4					
+5381	Linaria odora	7	5.5		4.8					
+5382	Tragopogon borysthenicus	8	5.5		4.8					
+5383	Agropyron dasyanthum	8.5	5.5		5					
+5384	Centaurea borysthenica									
+5385	Tragopogon ucrainicus	8.5	5		5.8					
+5386	Cneorum tricoccon	8.5	9		2.5	5.5	3.5	0		
+5387	Daucus carota maximus	8	6	5	4	-1	4	0		
+5388	Teucrium capitatum majoricum									
+5389	Anthyllis cytisoides	8	8		2	8	4	0		
+5390	Lavandula dentata	8.5	8.7		2.8	6.5	3.6	1		
+5391	Genista tricuspidata									
+5392	Cistus albidus	8.5	8.7		3	3	3	0		
+5393	Teucrium balearicum									
+5394	Helichrysum litoreum	8.7	9.6		2.9	6.8	3.5	4		
+5395	Hypericum balearicum									
+5396	Pastinaca lucida									
+5397	Teucrium asiaticum									
+5398	Poa flaccidula	8	7.5		4	8	3	0		
+5399	Cyclamen balearicum									
+5400	Rhamnus ludovici-salvatoris									
+5401	Arum pictum	6.5	8		4.5	6.5	4.5	0		
+5402	Helicodiceros muscivorus	7	7.5		4		7	0		
+5403	Daphne rodriguezii									
+5405	Sanguisorba minor balearica	7	6	5	3	8	2	0		
+5406	Hypericum bupleuroides									
+5407	Asphodelus aestivus									
+5408	Colchicum filifolium	8	8		3	8	3	0		
+5409	Romulea columnae assumptionis	8.3	8.8		4.7		5.4	0		
+5410	Allium chamaemoly	7.5	9		3	7	3	0		
+5411	Parentucellia latifolia	8	8.8		3	5.7	3.7	0.5		
+5413	Filago pygmaea	8.5	10		3		3	0		
+5414	Hippocrepis multisiliquosa	8.5	10		2	8	2	0.5		
+5415	Polygala monspeliaca	8.3	8.8		4	7.7	2.7	0.5		
+5416	Galium murale	7.8	8		2.3	7.3		0		
+5417	Valerianella abyssinica	7.7	9		2.8	7.3		0.3		
+5418	Psora decipiens									
+5419	Limonium caprariense									
+5420	Limonium balearicum									
+5421	Senecio rodriguezii									
+5422	Frankenia hirsuta	8.9	10			8	5.3	6.7		
+5423	Euphorbia pithyusa	8.8	9.3		4.3	5	3.5	3		
+5424	Launaea cervicornis									
+5425	Lotus fulgurans									
+5427	Asphodelus fistulosus	8.3	9		3	6.5	6.3	0		
+5428	Erodium moschatum	8	8.1		3.4	6.4	0			
+5429	Erodium chium	8.5	10		3	7.5	7	0.5		
+5430	Oxalis cernua									
+5431	Urtica membranacea	7.3	8.8		4	7.3	7.3	0.3		
+5432	Raphanus raphanistrum landra	6	5	3	5	4	6	0		
+5433	Lupinus pilosus	8	11		4	7	7	0		
+5434	Silene gallica	7.8		4	3.7			0		
+5435	Carex buxbaumii	7	5.5		8	7	4	1		
+5436	Pedicularis palustris	7.6	4.3		8.8	5.4	2	0		
+5437	Allium denudatum	8	4.8		3.8					
+5438	Leontodon crispus asper	8.3	6.3		3.4	7.7	1.7	0		
+5439	Centaurea trinervia									
+5440	Linum nervosum	7.8	5.5		5.1					
+5441	Linum flavum	8.1	6.7	7	3.3	7.8	2.3	0		
+5442	Linum hirsutum	8.7	7.6		3.5	8.3	2.3	0		
+5443	Ononis arvensis	8	6	5	4	7	3	1		
+5444	Lepidium ruderale	8.8	6.4	6	4.3	6.8	5.9	0.9		
+5445	Carex aquatilis	8.5	6	6	9.3	5.5	3.5	0		
+5446	Vicia dumetorum	6	5.4	5	5.2	7.2	4.4	0		
+5447	Arctium nemorosum	5.5	5.1		6.5	6.8	8.4	0		
+5448	Drepanocladus kneiffii									
